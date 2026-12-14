@@ -1,3 +1,9 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/dac>
+
 # DAC Entity Linker
 
 Entity linker for the [Dutch historical newspaper collection](https://www.delpher.nl/nl/kranten) of the [Koninklijke Bibliotheek](https://www.kb.nl), National Library of the Netherlands. The linker links named entity mentions in newspaper articles to relevant DBpedia descriptions using either a binary SVM classifier or a neural net. For background information, please see the [project description](https://www.kb.nl/en/organisation/research-expertise/enrichment-of-digital-content) on the Koninklijke Bibliotheek website.
